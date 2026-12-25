@@ -41,7 +41,7 @@ config = hc.random_config() # => { 'learning_rate' : 0.2 }
 ## Developer mode
 
 ```
-  python setup.py develop
+  python -m pip install -e .
 ```
 
 # API
